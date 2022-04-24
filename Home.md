@@ -9,8 +9,8 @@ Each season is somehow independent from the others. Completing one event of a ce
 
 The events will usually be championships, but the Privateer mode (already available from season 1) allows you to break from the grind of a championship to focus on less stressing events. Racing Licences also help to break the pace..
 
-### **Currently released events:**
+## **Currently released events:**
 ![roadmap](https://user-images.githubusercontent.com/64638140/164980574-1875ac19-49ed-4f1c-b2db-583ee833005d.jpg)
 
-# Realism and Immersion
+## Realism and Immersion
 The main objective of the project is to achieve maximum player engagement by carefully balancing realism and immersion. Said balance is crafted by gathering data from real life championships and series, trying to put as much detail as possible without spoiling the fun of a good sim-racing game. In addition, fictional championships and events keep everything together, granting a good pace and a fair learning curve.
