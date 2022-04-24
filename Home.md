@@ -7,4 +7,6 @@ In this (hopefully) seven seasons journey the players can forge their own path -
 
 Each season is somehow independent from the others. Completing one event of a certain season will most of the time unlock every event from the next season, apart from some exclusive events which require a certain consistency in the career path.
 
-The events will usually be championships, but the Privateer mode (already available from season 1) allows you to break from the grind of a championship to focus on less stressing events. Racing Licences also help to break the pace.
+The events will usually be championships, but the Privateer mode (already available from season 1) allows you to break from the grind of a championship to focus on less stressing events. Racing Licences also help to break the pace..
+![roadmap](https://user-images.githubusercontent.com/64638140/164980574-1875ac19-49ed-4f1c-b2db-583ee833005d.jpg)
+
