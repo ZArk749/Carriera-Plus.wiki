@@ -12,3 +12,5 @@ The events will usually be championships, but the Privateer mode (already availa
 ### **Current released events:**
 ![roadmap](https://user-images.githubusercontent.com/64638140/164980574-1875ac19-49ed-4f1c-b2db-583ee833005d.jpg)
 
+#Realism and Immersion
+The main objective of the project is to achieve maximum player engagement by carefully balancing realism and immersion. Said balance is crafted by gathering data from real life championships and series, trying to put as much detail as possible without spoiling the fun of a good sim-racing game. In addition, fictional championships and events keep everything together, granting a good pace and a fair learning curve.
