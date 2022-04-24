@@ -9,6 +9,6 @@ Each season is somehow independent from the others. Completing one event of a ce
 
 The events will usually be championships, but the Privateer mode (already available from season 1) allows you to break from the grind of a championship to focus on less stressing events. Racing Licences also help to break the pace..
 
-## **Current released events:**
+### **Current released events:**
 ![roadmap](https://user-images.githubusercontent.com/64638140/164980574-1875ac19-49ed-4f1c-b2db-583ee833005d.jpg)
 
