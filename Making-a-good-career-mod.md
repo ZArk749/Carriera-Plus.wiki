@@ -25,3 +25,9 @@ You can use Quick Drive Presets in Content Manager to save your race settings lo
 Once you are confident enough to make your mod, go for it. As a general advice, don't work on the UI component right away but rather check if the core part of the mod is of your liking. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event?
 
 Testing is the most time-consuming phase, but doing it will save you from bad feedback later. Plus, there is no chance you will all the problems on your own. Ask for help. Share it with others. Damn, publish it on RaceDepartment and mark it as beta. Whatever you see fit.
+
+
+## Getting some quality content
+I recommend [this wiki](https://github.com/archibaldmilton/Girellu/wiki/List-of-Assetto-Mods) in order to discern good mods from bad mods. It doesn't keep track of everything of course, and as a matter of fact ACICP uses some content from the "naughty list" for various reasons. It is nonetheless a good reference to understand why you shouldn't use that shady, encrypted car with funny physics.
+
+[This spreadsheet](https://docs.google.com/spreadsheets/d/1UcjQGfjGOAzGPf2VqraRgZsKHmZiTqWJmrnMHHh323A/edit?usp=drivesdk) contains a list of basically every Assetto Corsa track known to man. So if you are trying to recreate that 1965 niche race nobody knows about, you may find your luck there. Maybe cross-reference what you find with Girellu's wiki. Please.
