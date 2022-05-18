@@ -9,7 +9,7 @@ The guide won't cover (at least for now) topics that are related to cars/track i
 If you plan to make something big (even a single career series with 10+ events) it's crucial that you have an efficient workflow. You will work in an enviroment that was not meant for the end user to fiddle around that much. Following some simple rules will eventually make you save a lot of time. **PLEASE NOTE** that said rules are a result of a trial-and-error process and your desired workflow may be different.
 
 ## Planning and feasibility
-This may as well apply in every aspect of life: you need to have a general idea of what kind of mod you want to make.
+This may as well apply to every aspect of life: you need to have a general idea of what kind of mod you want to make.
 If you think of what you want to do WHILE you are doing it, you are exposing yourself to scope creep, burnout, or just not liking the final result.
 You can surely course-correct and/or subdivide your work to smaller tasks(in fact, ACICP is loosely planned and ideated season by season).
 
