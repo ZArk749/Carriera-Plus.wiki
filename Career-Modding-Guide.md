@@ -19,7 +19,7 @@ Let's use an example: you want to make a quick race at Imola with the Tatuus FA0
 If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane. This happens because the track AI ideal line was made with other types of cars in mind. The FA01 is just too stiff to hop on the kerb and thus it spins.
 There is a way to fix this, but it's not the point. The lesson here is that you found out a problem BEFORE making a proper career mod, saving you a lot of time. And you didn't even need to actually play!
 
-You can use Quick Drive Presets in Content Manager to save your race settings load them in the future. This also saves a lot of time.
+You can use Quick Drive Presets in Content Manager to save your race settings and load them in the future. This also saves a lot of time.
 
 ## Implementation and testing
 Once you are confident enough to make your mod, go for it. As a general advice, don't work on the UI component right away but rather check if the core part of the mod is of your liking. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event?
