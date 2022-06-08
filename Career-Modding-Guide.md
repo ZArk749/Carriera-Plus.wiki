@@ -70,5 +70,24 @@ I made some comments to `event.ini` hoping you can understand best what every in
 * Depending on your type of event, `race.ini` may have more than one `[SESSION_X]` tag. Copy each one of them to `event.ini`
 * If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason CM doesn't put them in order, but you can dump them at the end of the file to keep your file clean. Please note that this is not the only way to do this, as we will see other ways to set up opponents, but this is the most immediate method and will work for every situation.
 
+## Step 3 - Testing it out
+You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show up to get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something will get more in depth in other sections.
 
+The naming convention is quite straightforward: you need to put the prefix
+
+`series`
+
+onto your folder name. Other than that, everything is permitted (within folder naming limitations). You may want to come up with your own naming convention to get a specific order. For example, ACICP series are named seriesx_1** so that ACICP events appear on the right side of the vanilla career events.
+
+For this example, we will rename the folder
+
+`series_BASE TEMPLATE`
+
+After you renamed the folder, it should appear on the CM Career window:
+
+![Career Icon](https://user-images.githubusercontent.com/64638140/172606041-e7ce9d27-6eaa-4f30-82e7-721e9da223c0.png)
+
+Note that we did not put any preview pictures, so this square will stay blank. We will enhance this series in the next section.
+
+You have now made a working career mod! You can test it out to check if everything is to your liking. In the next section, we will go more in-depth and understand better how to make a career mod.
 
