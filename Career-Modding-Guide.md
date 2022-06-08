@@ -31,3 +31,12 @@ Testing is the most time-consuming phase, but doing it will save you from bad fe
 I recommend Girellu's [wiki](https://github.com/archibaldmilton/Girellu/wiki/List-of-Assetto-Mods) in order to discern good mods from bad mods. It doesn't keep track of everything of course, and as a matter of fact ACICP uses some content from the "naughty list" for various reasons. It is nonetheless a good reference to understand why you shouldn't use that shady, encrypted car with funny physics.
 
 [This spreadsheet](https://docs.google.com/spreadsheets/d/1UcjQGfjGOAzGPf2VqraRgZsKHmZiTqWJmrnMHHh323A/edit?usp=drivesdk) contains a list of basically every Assetto Corsa track known to man. So if you are trying to recreate that 1965 niche race nobody knows about, you may find your luck there. Maybe cross-reference what you find with Girellu's wiki. Please.
+
+# Making your first career mod
+This section aims to get a career event done real quick to familiarize with some of the peculiarities of the process. In fact, the quickest method available is to exploit the game itself and make it do the boring work.
+
+Step 1 - Skeleton
+This is simple: you can download the base career template here. Next up, put it in this directory:
+`\assettocorsa\content\career\`
+![A](https://user-images.githubusercontent.com/64638140/172592017-d74a2841-cb4a-4d3e-a089-9a5bc9d2eaad.png)
+Inside, you will find a folder `event1` and a `series.ini` file. Open the latter
