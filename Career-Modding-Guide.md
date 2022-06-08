@@ -67,7 +67,8 @@ and open `event.ini`.
 
 I made some comments to `event.ini` hoping you can understand best what every instruction means, but for this guide you only need these notions:
 * Every [TAG] type that is present both in `race.ini` and `event.ini` must be copied to `event.ini`. For example, the `[RACE]` tag is present on both files so you can copy the content from `race.ini` onto `event.ini`
-* Depending on your type of event, `race.ini` may have more than one [SESSION_X] tag. Copy each one of them to `event.ini`
+* Depending on your type of event, `race.ini` may have more than one `[SESSION_X]` tag. Copy each one of them to `event.ini`
+* If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason CM doesn't put them in order, but you can dump them at the end of the file to keep your .ini clean. Please note that this is not strictly necessary, as we will se other ways to set up opponents, but this is the most general way that will work for every situation.
 
 
 
