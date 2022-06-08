@@ -45,19 +45,19 @@ This is simple: you can download the base career template here. Next up, put it 
 Inside, you will find a folder `event1` and a `series.ini` file. Open the latter and fill it up following the commented instructions.
 For this guide, i will create a single event series that can be beaten with a gold medal:
 
-`[SERIES]`
-`CODE=TUT`
-`NAME=Tutorial`
-`DESCRIPTION=Career tutorial`
-`REQUIRES=`
-`REQUIRESANY=`
-`POINTS=`
-`MODEL=`
+`[SERIES]
+CODE=TUT
+NAME=Tutorial
+DESCRIPTION=Career tutorial
+REQUIRES=
+REQUIRESANY=
+POINTS=
+MODEL=
 
-`[GOALS] `
-`TIER1=1`
-`TIER2=0 `
-`TIER3=0`
+[GOALS] 
+TIER1=1
+TIER2=0 
+TIER3=0`
 
 ## Step 2 - Exploiting Content Manager
 You may know that Assetto Corsa is divided into two different programs: the launcher and the actual game. The job of the launcher is to set up the .ini files that then will be read by the actual game. Content Manager does the same work and then boots the game, and in this step we will scoop the `race.ini` file that will be kindly compiled by CM.
