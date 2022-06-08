@@ -62,3 +62,12 @@ Open the file, then go back to
 `\assettocorsa\content\career\event1`
 
 and open `event.ini`.
+
+![C](https://user-images.githubusercontent.com/64638140/172595425-e9002b28-3781-4c52-a719-ee326a011159.png)
+
+I made some comments to `event.ini` hoping you can understand best what every instruction means, but for this guide you only need these notions:
+* Every [TAG] type that is present both in `race.ini` and `event.ini` must be copied to `event.ini`. For example, the `[RACE]` tag is present on both files so you can copy the content from `race.ini` onto `event.ini`
+* Depending on your type of event, `race.ini` may have more than one [SESSION_X] tag. Copy each one of them to `event.ini`
+
+
+
