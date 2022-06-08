@@ -35,8 +35,31 @@ I recommend Girellu's [wiki](https://github.com/archibaldmilton/Girellu/wiki/Lis
 # Making your first career mod
 This section aims to get a career event done real quick to familiarize with some of the peculiarities of the process. In fact, the quickest method available is to exploit the game itself and make it do the boring work.
 
-Step 1 - Skeleton
+## Step 1 - Skeleton
+
 This is simple: you can download the base career template here. Next up, put it in this directory:
 `\assettocorsa\content\career\`
+
 ![A](https://user-images.githubusercontent.com/64638140/172592017-d74a2841-cb4a-4d3e-a089-9a5bc9d2eaad.png)
-Inside, you will find a folder `event1` and a `series.ini` file. Open the latter
+
+Inside, you will find a folder `event1` and a `series.ini` file. Open the latter and fill it up following the commented instructions.
+For this guide, i will create a single event series that can be beaten with a gold medal:
+
+`[SERIES]`
+`CODE=TUT`
+`NAME=Tutorial`
+`DESCRIPTION=Career tutorial`
+`REQUIRES=`
+`REQUIRESANY=`
+`POINTS=`
+`MODEL=`
+
+`[GOALS] `
+`TIER1=1`
+`TIER2=0 `
+`TIER3=0`
+
+## Step 2 - Exploiting Content Manager
+You may know that Assetto Corsa is divided into two different programs: the launcher and the actual game. The job of the launcher is to set up the .ini files that then will be read by the actual game. Content Manager does the same work and then boots the game, and in this step we will scoop the `race.ini` file that will be kindly compiled by CM.
+![B](https://user-images.githubusercontent.com/64638140/172593962-b3b07bfb-c43b-4f31-b992-742c3de0cae4.png)
+
