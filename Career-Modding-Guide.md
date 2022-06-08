@@ -48,9 +48,17 @@ For this guide, i will create a single event series that can be beaten with a go
 
 ![series.ini](https://user-images.githubusercontent.com/64638140/172594666-82d56653-ddd2-4a24-b98e-6591b3742816.png)
 
-Notepad++ is highly reccomended.
+Notepad++ is highly recommended.
 
 ## Step 2 - Exploiting Content Manager
 You may know that Assetto Corsa is divided into two different programs: the launcher and the actual game. The job of the launcher is to set up the .ini files that then will be read by the actual game. Content Manager does the same work and then boots the game, and in this step we will scoop the `race.ini` file that will be kindly compiled by CM.
 ![B](https://user-images.githubusercontent.com/64638140/172593962-b3b07bfb-c43b-4f31-b992-742c3de0cae4.png)
+After this, CM will create a `race.ini` file into this directory:
 
+`This PC\Documents\Assetto Corsa\cfg`
+
+Open the file, then go back to
+
+`\assettocorsa\content\career\event1`
+
+and open `event.ini`.
