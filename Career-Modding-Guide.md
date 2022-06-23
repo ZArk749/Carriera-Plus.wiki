@@ -13,11 +13,11 @@ This may as well apply to every aspect of life: you need to have a general idea 
 If you think of what you want to do WHILE you are doing it, you are exposing yourself to scope creep, burnout, or just not liking the final result.
 You can surely course-correct and/or subdivide your work to smaller tasks(in fact, ACICP is loosely planned and ideated season by season).
 
-Once you have done that, launching a normal AC race that recreates your idea will help you understand what the game can actually do. There's no real need to participate in the event: just let the AI run and see if some problems occour. 
+Once you have done that, launching a normal AC race that recreates your idea can catch serious issues early on. There's no real need to participate in the event: just let the AI run and see if some problems occour. 
 
-Let's use an example: you want to make a quick race at Imola with the Tatuus FA01. I'm using Kunos content in this example to point out that problems may occour even with vanilla content.
+Let's use an example: you want to make a quick race at Imola with the Tatuus FA01. I'm using Kunos content in this example to point out that problems occour even with vanilla content.
 If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane. This happens because the track AI ideal line was made with other types of cars in mind. The FA01 is just too stiff to hop on the kerb and thus it spins.
-There is a way to fix this, but it's not the point. The lesson here is that you found out a problem as soon as possible, saving you a lot of trouble going back to the drawing board after you made a functioning mod. And you didn't even need to actually play!
+There is a way to fix this, but it's not the point. The lesson here is that you avoided a lot of trouble going back to the drawing board after you made a functioning mod. And you didn't even need to actually play!
 
 You can use Quick Drive Presets in Content Manager to save your race settings and load them in the future. This also saves a lot of time.
 
