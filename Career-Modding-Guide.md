@@ -134,9 +134,9 @@ For example,
 
 means that you need to complete both series in order to unlock the one you are writing;
 
-`REQUIRES=seriesx104,seriesx_101
+`REQUIRES=seriesx104,seriesx_101`
 
-REQUIRESANY=1`
+`REQUIRESANY=1`
 
 means that the game will only check if you completed one of the two required series.
 
