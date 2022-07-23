@@ -104,32 +104,24 @@ This file contains all the general information about the serie and some informat
 Under this tag there are the main information of the series.
 
 
-`CODE`
-
-This name should be an abbreviation of the series name. There is no real requirement for this value, but usually short text work better as this is shown in the UI
+`CODE` should be an abbreviation of the series name. There is no real requirement for this value, but usually short text work better as this is shown in the UI.
 
 
-`NAME`
+`NAME` is the proper name of the series. Again, no real requirements, and you can use longer texts. Very long texts (30+ characters) get chopped off in the career page icon.
 
-The proper name of the series. Again, no real requirements, and you can use longer texts. Very long texts (30+ characters) get chopped off in the career page icon.
 ![B1](https://user-images.githubusercontent.com/64638140/180612948-e197e4af-d977-456f-a530-0f722dacb3d4.png)
 
 
-`DESCRIPTION`
-This text is shown on the "start" page of the series. The start page of the series shows up when you first click on it, or everytime you click the "i" that appears when you hover on the career image icon. This can contain very large texts.
+`DESCRIPTION` is the text shown on the "start" page of the series. The start page of the series shows up when you first click on it, or everytime you click the "i" that appears when you hover on the career image icon. This can contain very large texts.
 
 ![immagine](https://user-images.githubusercontent.com/64638140/180613029-84d438d5-dc82-40f4-af5e-b57e6edd0b3e.png)
 
-`REQUIRES`
-
-
-In this section, you can put any career series that you want the player to complete to unlock the series. You must use folder names, separated by a comma. For example:
+`REQUIRES` defines the series that the player needs to win before unlocking this one. You must use folder names, separated by a comma. For example:
 
 `REQUIRES=seriesx104,seriesx101`
 
 
-`REQUIRESANY`
-Changes the previous instruction reading. 0 means AND, 1 means OR.
+`REQUIRESANY` changes the way the previous instruction is read. 0 means AND, 1 means OR.
 For example, 
 
 `REQUIRES=seriesx104,seriesx_101
@@ -145,16 +137,13 @@ REQUIRESANY=1`
 means that the game will only check if you completed one of the two required series.
 
 
-`POINTS`
-Sets the points assignment. Example:
+`POINTS` sets the points assignment. Example:
 
 `POINTS=25,18,15,12,10,8,6,4,2,1`
 will tell the game to assign 25 point for the first place in every race, 18 for the second place and so on. Please note that this is relevant only if the series is a championship, more on that later.
 
 
-`MODEL`
-
-Not really relevant. In some vanilla files this attribute is described as it follows:
+`MODEL` is not really relevant. In some vanilla files this attribute is described as it follows:
 
 `_if this is present then the standings table in championship mode displays the player's car model as well_`
 
@@ -174,20 +163,14 @@ There's no explicit declaration of the series type, but by filling some attribut
 
 **Championship attributes**:Fill one of these to make your serie a championship.
 
-`POINTS`
+`POINTS` sets the minimum points required to win. By using this you can technically complete a serie without competing in each event.
 
-Minimum points required to win the series. By using this you can technically win a serie without competing in each event.
-
-`RANKING`
-
-Minumum standings position required to win the series.
+`RANKING` sets the minimum standings position required to win the serie.
 
 
 **Event-based attributes**:Fill them all in if you want an event-based serie.
 
-`TIERX`
-
-Amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
+`TIERX` is the amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
 
 `TIER1=6
 
