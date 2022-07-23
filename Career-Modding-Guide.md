@@ -96,6 +96,8 @@ You have now made a working career mod! You can test it out to check if everythi
 
 Now that you have your working career mod, you can actually fiddle around with the code that make it work. This section is based on the core notion that in AC **almost every parseable instruction in the .ini files is valid**. Some do break the game, but others can be exploited and we will go in depth of the dos and dont's, and why you would actually want to mess around with the code to make an interesting mod.
 
+I will mostly use the BTCC serie from ACICP so that you can check yourself what is written here.
+
 ## Series.ini
 This file contains all the general information about the serie and some information on how to show the events.
 
