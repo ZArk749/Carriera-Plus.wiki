@@ -123,6 +123,7 @@ Under this tag there are the main information of the series.
 `REQUIRES=seriesx104,seriesx101`
 
 
+
 `REQUIRESANY` changes the way the previous instruction is read. 0 means AND, 1 means OR.
 For example, 
 
