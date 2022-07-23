@@ -100,13 +100,20 @@ Now that you have your working career mod, you can actually fiddle around with t
 This file contains all the general information about the serie and some information on how to show the events.
 
 `[SERIES] `
+
 Under this tag there are the main information of the series.
 
+
 `CODE`
+
 This name should be an abbreviation of the series name. There is no real requirement for this value, but usually short text work better as this is shown in the UI
+
+
 `NAME`
+
 The proper name of the series. Again, no real requirements, and you can use longer texts. Very long texts (30+ characters) get chopped off in the career page icon.
 ![B1](https://user-images.githubusercontent.com/64638140/180612948-e197e4af-d977-456f-a530-0f722dacb3d4.png)
+
 
 `DESCRIPTION`
 This text is shown on the "start" page of the series. The start page of the series shows up when you first click on it, or everytime you click the "i" that appears when you hover on the career image icon. This can contain very large texts.
@@ -115,45 +122,77 @@ This text is shown on the "start" page of the series. The start page of the seri
 
 `REQUIRES`
 
+
 In this section, you can put any career series that you want the player to complete to unlock the series. You must use folder names, separated by a comma. For example:
-`REQUIRES=seriesx104,seriesx_101`
+
+`REQUIRES=seriesx104,seriesx101`
+
 
 `REQUIRESANY`
 Changes the previous instruction reading. 0 means AND, 1 means OR.
 For example, 
+
 `REQUIRES=seriesx104,seriesx_101
+
 REQUIRESANY=0`
+
 means that you need to complete both series in order to unlock the one you are writing;
+
 `REQUIRES=seriesx104,seriesx_101
+
 REQUIRESANY=1`
+
 means that the game will only check if you completed one of the two required series.
+
 
 `POINTS`
 Sets the points assignment. Example:
+
 `POINTS=25,18,15,12,10,8,6,4,2,1`
 will tell the game to assign 25 point for the first place in every race, 18 for the second place and so on. Please note that this is relevant only if the series is a championship, more on that later.
 
+
 `MODEL`
+
+Not really relevant. In some vanilla files this attribute is described as it follows:
+
 `_if this is present then the standings table in championship mode displays the player's car model as well_`
+
 leaving it blank would not make any difference though, at least in the CM launcher.
 
+
 `[GOALS] `
+
 Here you can change the series type, that we will call as follows:
+
 * Championship: As you would expect, your finishing position will determine your points assignment from the `POINTS` attribute, and you complete the series by reaching a certain position or a certain points cap, depending on other attributes. It is highly suggested from the UI to play the events in sequence, but by double-clicking you can actually play any event you want (without getting points from past events of course).
 * Event-based: In each event you can grab some medals that make you complete the series. There's no incentive to play events in sequence, but vanilla UI descriptions sometimes suggest some continuity (for example, you could find event descriptions like "you did well in the previous race...").
 
-There's no explicit declaration of the series type, but by filling some attributes and leaving others blank the launcher automatically detects the series type. If all attributes are filled, the "last instruction" rule is in effect.
+
+There's no explicit declaration of the series type, but by filling some attributes and leaving others blank the launcher automatically detects the what it's dealing with. If all attributes are filled, the "last instruction" rule is in effect.
+
 
 **Championship attributes**:Fill one of these to make your serie a championship.
+
 `POINTS`
+
 Minimum points required to win the series. By using this you can technically win a serie without competing in each event.
+
 `RANKING`
+
 Minumum standings position required to win the series.
 
+
 **Event-based attributes**:Fill them all in if you want an event-based serie.
+
 `TIERX`
+
 Amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
+
 `TIER1=6
+
 TIER2=0
+
 TIER3=0`
+
 This will the game that the player will need 6 bronze medals to win.
