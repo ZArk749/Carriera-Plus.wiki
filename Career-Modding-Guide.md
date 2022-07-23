@@ -81,7 +81,7 @@ onto your folder name. Other than that, everything is permitted (within folder n
 
 For this example, we will rename the folder
 
-`series_BASE TEMPLATE`
+`seriesy_BASE TEMPLATE`
 
 After you renamed the folder, it should appear on the CM Career window:
 
