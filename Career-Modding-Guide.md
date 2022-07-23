@@ -101,7 +101,7 @@ I will mostly use the BTCC serie from ACICP so that you can check yourself what 
 ## Series.ini
 This file contains all the general information about the serie and some information on how to show the events.
 
-`[SERIES] `
+### [SERIES]
 
 Under this tag there are the main information of the series.
 
@@ -154,7 +154,7 @@ will tell the game to assign 25 point for the first place in every race, 18 for 
 leaving it blank would not make any difference though, at least in the CM launcher.
 
 
-`[GOALS] `
+### [GOALS]
 
 Here you can change the series type, that we will call as follows:
 
