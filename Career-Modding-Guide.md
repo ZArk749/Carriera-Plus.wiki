@@ -173,7 +173,9 @@ There's no explicit declaration of the series type, but by filling some attribut
 `TIERX` is the amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
 
 `TIER1=6`
+
 `TIER2=0`
+
 `TIER3=0`
 
 This will the game that the player will need 6 bronze medals to win.
