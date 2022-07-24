@@ -118,38 +118,19 @@ Under this tag there are the main information of the series.
 
 ![immagine](https://user-images.githubusercontent.com/64638140/180613029-84d438d5-dc82-40f4-af5e-b57e6edd0b3e.png)
 
-`REQUIRES` defines the series that the player needs to win before unlocking this one. You must use folder names, separated by a comma. For example:
-
-`REQUIRES=seriesx104,seriesx101`
-
-Means that CLIO CUP and LICENSE R are required.
+`REQUIRES` defines the series that the player needs to win before unlocking this one. You must use folder names, separated by a comma. For example,, `REQUIRES=seriesx104,seriesx101` means that CLIO CUP and LICENSE R are required.
 
 
 `REQUIRESANY` changes the way the previous instruction is read. 0 means AND, 1 means OR.
-For example, 
-
-`REQUIRES=seriesx104,seriesx_101`
-
-`REQUIRESANY=0`
-
-means that you need to complete both series in order to unlock the one you are writing;
-
-`REQUIRES=seriesx104,seriesx_101`
-
-`REQUIRESANY=1`
-
-means that the game will only check if you completed one of the two required series.
+Using the previous example, `REQUIRESANY=0` means that you need to complete both series in order to unlock the selected one; `REQUIRESANY=1` means that the game will only check if you completed one of the two required series.
 
 
-`POINTS` sets the points assignment. Example:
-
-`POINTS=25,18,15,12,10,8,6,4,2,1`
-will tell the game to assign 25 point for the first place in every race, 18 for the second place and so on. Please note that this is relevant only if the series is a championship, more on that later.
+`POINTS` sets the points assignment. Example: `POINTS=25,18,15,12,10,8,6,4,2,1` will tell the game to assign 25 point for the first place in every race, 18 for the second place and so on. Please note that this is relevant only if the series is a championship, more on that later.
 
 
 `MODEL` is not really relevant. In some vanilla files this attribute is described as it follows:
 
-`_if this is present then the standings table in championship mode displays the player's car model as well_`
+_if this is present then the standings table in championship mode displays the player's car model as well_
 
 leaving it blank would not make any difference though, at least in the CM launcher.
 
@@ -177,9 +158,7 @@ There's no explicit declaration of the series type, but by filling some attribut
 `TIERX` is the amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
 
 `TIER1=6`
-
 `TIER2=0`
-
 `TIER3=0`
 
-This will the game that the player will need 6 bronze medals to win.
+This will tell the game that the player will need 6 bronze medals to win.
