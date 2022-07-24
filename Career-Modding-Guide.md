@@ -100,11 +100,11 @@ I will mostly use the BTCC serie from ACICP so that you can check yourself what 
 
 **FOLDER HIERARCHY:**
 > series_name
-> > preview.png
-> > start.png
-> > series.ini
-> > opponents.ini
-> > eventx
+> > * preview.png
+> > * start.png
+> > * series.ini
+> > * opponents.ini
+> > * eventx
 > > > event.ini
 
 ## Series.ini
