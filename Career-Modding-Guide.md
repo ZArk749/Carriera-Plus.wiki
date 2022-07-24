@@ -118,7 +118,7 @@ Under this tag there are the main information of the series.
 
 ![immagine](https://user-images.githubusercontent.com/64638140/180613029-84d438d5-dc82-40f4-af5e-b57e6edd0b3e.png)
 
-`REQUIRES` defines the series that the player needs to win before unlocking this one. You must use folder names, separated by a comma. For example,, `REQUIRES=seriesx104,seriesx101` means that CLIO CUP and LICENSE R are required.
+`REQUIRES` defines the series that the player needs to win before unlocking this one. You must use folder names, separated by a comma. For example, `REQUIRES=seriesx104,seriesx101` means that CLIO CUP and LICENSE R are required.
 
 
 `REQUIRESANY` changes the way the previous instruction is read. 0 means AND, 1 means OR.
@@ -130,7 +130,7 @@ Using the previous example, `REQUIRESANY=0` means that you need to complete both
 
 `MODEL` is not really relevant. In some vanilla files this attribute is described as it follows:
 
-_if this is present then the standings table in championship mode displays the player's car model as well_
+"_if this is present then the standings table in championship mode displays the player's car model as well_"
 
 leaving it blank would not make any difference though, at least in the CM launcher.
 
@@ -157,8 +157,8 @@ There's no explicit declaration of the series type, but by filling some attribut
 
 `TIERX` is the amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
 
-`TIER1=6`
-`TIER2=0`
-`TIER3=0`
+`TIER1=3`
+`TIER2=2`
+`TIER3=1`
 
-This will tell the game that the player will need 6 bronze medals to win.
+This will tell the game that the player will need 3 bronze medals, 2 silver medals and a golden one to win.
