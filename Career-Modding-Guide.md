@@ -139,21 +139,21 @@ leaving it blank would not make any difference though, at least in the CM launch
 
 Here you can change the series type, that we will call as follows:
 
-* Championship: As you would expect, your finishing position will determine your points assignment from the `POINTS` attribute, and you complete the series by reaching a certain position or a certain points cap, depending on other attributes. It is highly suggested from the UI to play the events in sequence, but by double-clicking you can actually play any event you want (without getting points from past events of course).
-* Event-based: In each event you can grab some medals that make you complete the series. There's no incentive to play events in sequence, but vanilla UI descriptions sometimes suggest some continuity (for example, you could find event descriptions like "you did well in the previous race...").
+* **Championship**: As you would expect, your finishing position will determine your points assignment from the `POINTS` attribute, and you complete the series by reaching a certain position or a certain points cap, depending on other attributes. It is highly suggested from the UI to play the events in sequence, but by double-clicking you can actually play any event you want (without getting points from past events of course).
+* **Event-based**: In each event you can grab some medals that make you complete the series. There's no incentive to play events in sequence, but vanilla UI descriptions sometimes suggest some continuity (for example, you could find event descriptions like "you did well in the previous race...").
 
 
 There's no explicit declaration of the series type, but by filling some attributes and leaving others blank the launcher automatically detects the what it's dealing with. If all attributes are filled, the "last instruction" rule is in effect.
 
 
-**Championship attributes**:Fill one of these to make your serie a championship.
+**Championship attributes**: Fill one of these to make your serie a championship.
 
 `POINTS` sets the minimum points required to win. By using this you can technically complete a serie without competing in each event.
 
 `RANKING` sets the minimum standings position required to win the serie.
 
 
-**Event-based attributes**:Fill them all in if you want an event-based serie.
+**Event-based attributes**: Fill them all in if you want an event-based serie.
 
 `TIERX` is the amount of required "X" metals to win the serie, 1 being bronze, 2 being silver and 3 being gold. Here's an example:
 
