@@ -98,13 +98,14 @@ Now that you have your working career mod, you can actually fiddle around with t
 
 I will mostly use the BTCC serie from ACICP so that you can check yourself what is written here.
 
+**FOLDER HIERARCHY:**
 > series_name
-> > eventx
-> > > event.ini
 > > preview.png
 > > start.png
 > > series.ini
 > > opponents.ini
+> > eventx
+> > > event.ini
 
 ## Series.ini
 This file contains all the general information about the serie and some information on how to show the events.
