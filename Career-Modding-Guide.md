@@ -105,7 +105,7 @@ I will mostly use the BTCC serie from ACICP so that you can check yourself what 
 > > * series.ini
 > > * opponents.ini
 > > * eventx
-> > > event.ini
+> > * > event.ini
 
 ## Series.ini
 This file contains all the general information about the serie and some information on how to show the events.
