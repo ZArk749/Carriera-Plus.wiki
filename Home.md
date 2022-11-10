@@ -1,5 +1,5 @@
 # **Carriera Plus - The ultimate career immersion mod**
-![Screenshot_alfa_romeo_giulietta_qv_modena31_11-10-121-15-9-31](https://user-images.githubusercontent.com/64638140/164980358-e163a5ba-1174-4603-a29a-f9148ff52177.jpg)
+![1](https://user-images.githubusercontent.com/64638140/201174637-7ef5f353-513f-4a1f-a446-e50c8112e4bb.png)
 Assetto Corsa Carriera Plus (ACCP) is a career modification for the game Assetto Corsa. It is focused on providing a more immersive, personal and engaging singleplayer experience for the player.
 
 ## About
