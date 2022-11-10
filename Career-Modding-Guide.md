@@ -36,7 +36,7 @@ This section aims to get a career event done real quick to familiarize with some
 
 ## Step 1 - Skeleton
 
-This is simple: you can download the base career template [here](https://github.com/ZArk749/ACICP/releases/download/Toolkit/BASE.TEMPLATE.zip). Next up, put it in this directory:
+This is simple: you can download the base career template [here](https://github.com/ZArk749/Carriera-Plus/releases/download/Toolkit/BASE.TEMPLATE.zip). Next up, put it in this directory:
 
 `\assettocorsa\content\career\`
 
