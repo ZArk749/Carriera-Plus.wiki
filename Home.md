@@ -11,8 +11,8 @@ The events will usually be championships, but there are a bunch of out-of-the-bo
 ## Realism and Immersion
 The main objective of the project is to achieve maximum player engagement by carefully balancing realism and immersion. Said balance is crafted by gathering data from real life championships and series, trying to put as much detail as possible without spoiling the fun of a good sim-racing game. In addition, fictional championships and events keep everything together, granting rythm and a fair learning curve.
 
-On each series banner, you can find these symbols according to how is it close to the real event:
-![Realims infographics](https://user-images.githubusercontent.com/64638140/164999427-ccf0a3f1-b28f-468e-a3fa-b18ea8e00c85.png)
+On each series banner, you can find these symbols according to how is it close to the real event (if it is inspired on a real competition):
+![Realims infographics V2](https://user-images.githubusercontent.com/64638140/201174865-980631f7-22e8-4d37-bb1f-e576de18f1ca.jpg)
 
 
 ## **Currently released events**
