@@ -13,8 +13,3 @@ The main objective of the project is to achieve maximum player engagement by car
 
 On each series banner, you can find these symbols according to how is it close to the real event (if it is inspired on a real competition):
 ![Realims infographics V2](https://user-images.githubusercontent.com/64638140/201174865-980631f7-22e8-4d37-bb1f-e576de18f1ca.jpg)
-
-
-## **Currently released events**
-![roadmap](https://user-images.githubusercontent.com/64638140/164980574-1875ac19-49ed-4f1c-b2db-583ee833005d.jpg)
-
