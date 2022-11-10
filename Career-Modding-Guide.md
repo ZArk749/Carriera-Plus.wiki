@@ -77,7 +77,7 @@ The naming convention is quite straightforward: you need to put the prefix
 
 `series`
 
-onto your folder name. Other than that, everything is permitted (within folder naming limitations). You may want to come up with your own naming convention to get a specific order. For example, ACICP series are named seriesx_1** so that ACICP events appear on the right side of the vanilla career events.
+onto your folder name. Other than that, everything is permitted (within folder naming limitations). You may want to come up with your own naming convention to get a specific order. For example, ACCP series are named seriesx_1** so that ACCP events appear on the right side of the vanilla career events.
 
 For this example, we will rename the folder
 
@@ -95,7 +95,7 @@ You have now made a working career mod! You can test it out to check if everythi
 
 Now that you have your working career mod, you can actually fiddle around with the code that make it work. This section is based on the core notion that in AC **almost every parseable instruction in the .ini files is valid**. Some do break the game, but others can be exploited and we will go in depth of the dos and dont's, and why you would actually want to mess around with the code to make an interesting mod.
 
-I will mostly use the BTCC serie from ACICP so that you can check yourself what is written here.
+I will mostly use the BTCC serie from ACCP so that you can check yourself what is written here.
 
 **FOLDER HIERARCHY:**
 > series_name
