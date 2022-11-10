@@ -71,7 +71,7 @@ Other than that, for this guide you only need these notions:
 * If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason (probably parallelization) CM doesn't put them in order, but you can dump them at the end of the file to keep your .ini nice and tidy. Please note that this is not the only way to do this. In fact we will see other ways to set up opponents, but this is the most immediate method and it will work for every situation.
 
 ## Step 3 - Testing it out
-You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show up to get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something we will get more in depth in other sections.
+You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show and to get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something we will get more in depth in other sections.
 
 The naming convention is quite straightforward: you need to put the prefix
 
