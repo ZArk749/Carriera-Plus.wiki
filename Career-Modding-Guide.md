@@ -68,7 +68,7 @@ I made some comments to `event.ini` hoping you can understand best what every in
 Other than that, for this guide you only need these notions:
 * Every `[TAG]` type that is present both in `race.ini` and `event.ini` must be copied to `event.ini`. For example, the `[RACE]` tag is present on both files so you can copy the content from `race.ini` onto `event.ini`
 * Depending on your type of event, `race.ini` may have more than one `[SESSION_X]` tag. Copy each one of them to `event.ini`
-* If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason CM doesn't put them in order, but you can dump them at the end of the file to keep your .ini nice and tidy. Please note that this is not the only way to do this. In fact we will see other ways to set up opponents, but this is the most immediate method and it will work for every situation.
+* If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason (probably parallelization) CM doesn't put them in order, but you can dump them at the end of the file to keep your .ini nice and tidy. Please note that this is not the only way to do this. In fact we will see other ways to set up opponents, but this is the most immediate method and it will work for every situation.
 
 ## Step 3 - Testing it out
 You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show up to get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something we will get more in depth in other sections.
