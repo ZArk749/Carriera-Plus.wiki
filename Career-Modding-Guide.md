@@ -1,34 +1,33 @@
 # Introduction
 ![Screenshot_bmw_m3_e92_s1_ks_nordschleife_11-10-121-14-38-12](https://user-images.githubusercontent.com/64638140/168295155-9ebf82f8-18e9-4104-a3e1-2a79917bbe4b.jpg)
-This guide contains useful information that will help you make a career mod in Assetto Corsa. All this knowledge has been gathered by the ACICP Team throughout development. The purpose of this is to render ACICP as open and expandable as possible, following the Assetto Corsa philosophy. 
+This guide contains useful information that will help you make a career mod in Assetto Corsa. All this knowledge has been gathered by the Carriera Plus Team throughout development. The purpose of this is to render ACCP as open and expandable as possible, following the Assetto Corsa philosophy. 
 
 The guide won't cover (at least for now) topics that are related to cars/track issues (fuel consumptions, AI trajectories...) that are nonetheless useful to make your custom career top-notch. This is because not enough research has been made in order to provide accurate and useful information.
 
+## Why career modding?
+The most obvious reason is of course progression. You can make serieses unlockable only if a previous championship is won, for example. This progress gets saved in the game itself.
+The true potential of career modding, though, is low-level development. You can avoid coding almost completely, but if you choose to do otherwise you can exploit the syntax to create new behaviours for the game. A great example is the ability to change car mid-championship: let's say you are creating a championship in which teams upgrade their cars throughout the season (i.e. stock, s1, s2...). This can be implemented by hardcoding a different car in the right .ini files, and it's something no custom championship or CM preset can achieve this easily. We will thoroughly explore syntax exploitation in the appropriate section.
+
+
 # General advice before starting
 
-If you plan to make something big (even a single career series with 10+ events) it's crucial that you have an efficient workflow. You will work in an enviroment that was not meant for the end user to fiddle around that much. Following some simple rules will eventually save a lot of time. **PLEASE NOTE** that said rules are a result of a trial-and-error process and your desired workflow may be different.
+As previously stated, you will need to code a little. This means working in an enviroment that was not meant for the end user to fiddle around with. Following some simple rules will save you a lot of time. **PLEASE NOTE** that the following rules are a result of a trial-and-error process and your desired workflow may be different.
 
-## Planning and feasibility
-This may as well apply to every aspect of life: you need to have a general idea of what kind of mod you want to make.
-If you think of what you want to do WHILE you are doing it, you are exposing yourself to scope creep, burnout, or just not liking the final result.
-You can surely course-correct and/or subdivide your work to smaller tasks(in fact, ACICP is loosely planned and ideated season by season).
-
-Once you have done that, launching a normal AC race that recreates your idea can catch serious issues early on. There's no real need to participate in the event: just let the AI run and see if some problems occour. 
+## Planning, implementation and testing
+This may as well apply to every aspect of life: you need to have a general idea of what kind of mod you want to make. ACCP itself is loosely planned, but some planning is necessary. Even launching a normal AC race that recreates your idea can catch serious issues early on. There's no real need to participate in the event: just let the AI run and see if some problems occour. 
 
 Let's use an example: you want to make a quick race at Imola with the Tatuus FA01, with 100% AI and aggression. I'm using Kunos content in this example to point out that problems occour even with vanilla content.
-If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane. This happens because the track AI ideal line was made with other types of cars in mind. The FA01 is just too stiff to hop on the kerb and thus it spins.
-There is a way to fix this, but the lesson here is that you saved yourself the trouble of going back to the drawing board after you made a functioning mod. And you didn't even need to actually play!
+If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane if they try to overtake. There is a way to fix (simply lower aggression) this, but the lesson here is that you catched an error and you are able to adjust it without laying a finger: you didn't even need to actually play!
 
-You can use Quick Drive Presets in Content Manager to save your race settings and load them in the future. This also saves a lot of time.
+When you are satisfied with your race, use Quick Drive Presets in Content Manager to save your race settings and load them in the future. This also saves a lot of time.
 
-## Implementation and testing
-Once you are confident enough to make your mod, go for it. As a general advice, don't work on the UI component right away but rather check if the core part of the mod is of your liking. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event because it wasn't particularly fun?
+Once all of that is out of the way, you can actually create your mod. As a general advice, work on the UI component last. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event because it wasn't particularly fun?
 
-Testing is the most time-consuming phase, but doing it will save you from bad feedback later. Plus, there is no chance you will find all the problems on your own. Ask for help. Share it with others. Damn, publish it on RaceDepartment and mark it as beta. Whatever you see fit.
+Focus on testing the core content. This is the most time-consuming phase, but doing it will make sure your mod works and you actually want to play with it. Plus, there is no chance you will find all the problems on your own. You may want to share your content with others.
 
 
 ## Getting some quality content
-I recommend [Girellu's wiki](https://github.com/archibaldmilton/Girellu/wiki/List-of-Assetto-Mods) in order to discern good mods from bad mods at a glance. It doesn't keep track of everything of course, and as a matter of fact ACICP uses some content from the "naughty list" for various reasons. It is nonetheless a good reference to understand why you shouldn't use that shady, encrypted car with funny physics.
+I recommend [Girellu's wiki](https://github.com/archibaldmilton/Girellu/wiki/List-of-Assetto-Mods) in order to discern good mods from bad mods at a glance. It doesn't keep track of everything of course, and as a matter of fact Carriera Plus uses some content from the "naughty list" for various reasons. It is nonetheless a good reference to understand why you shouldn't use that shady, encrypted car with funny physics.
 
 [This spreadsheet](https://docs.google.com/spreadsheets/d/1UcjQGfjGOAzGPf2VqraRgZsKHmZiTqWJmrnMHHh323A/edit?usp=drivesdk) contains a list of basically every Assetto Corsa track known to man. So if you are trying to recreate that 1965 niche race nobody knows about, you may find your luck there. Maybe cross-reference what you find with Girellu's wiki. Please.
 
