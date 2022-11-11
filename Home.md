@@ -6,7 +6,7 @@ In this (hopefully) seven seasons journey the players can forge their own path -
 
 Each season is somehow independent from the others. Completing one event of a certain season will most of the time unlock every event from the next season, apart from some exclusive events which require a certain consistency in the career path.
 
-The events will usually be championships, but there are a bunch of out-of-the-box series that allows the player to take a break from the grind of a championship to focus on less stressing events, without halting progression. Racing Licences also help with the pacing of the mod.
+The events are mostly championships, but there are a bunch of serieses that allows the player to take a break from the grind and focus on less stressing events, without halting progression. Racing Licences also help with pacing.
 
 ## Realism and Immersion
 The main objective of the project is to achieve maximum player engagement by carefully balancing realism and immersion. Said balance is crafted by gathering data from real life championships and series, trying to put as much detail as possible without spoiling the fun of a good sim-racing game. In addition, fictional championships and events keep everything together, granting rythm and a fair learning curve.
