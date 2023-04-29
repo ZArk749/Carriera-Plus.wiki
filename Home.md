@@ -8,10 +8,12 @@ Each season is somehow independent from the others. Completing one event of a ce
 
 The events are mostly championships, but there are a bunch of serieses that allows the player to take a break from the grind and focus on less stressing events, without halting progression. Racing Licences also help with pacing.
 
+![Screenshot_tatuusfa1_monza_10-9-122-19-25-50](https://user-images.githubusercontent.com/64638140/235292514-0f224076-29c1-429a-9fe8-7dcdb2f688af.jpg)
+
 ## Realism and Immersion
 The main objective of the project is to achieve maximum player engagement by carefully balancing realism and immersion. Said balance is crafted by gathering data from real life championships and series, trying to put as much detail as possible without spoiling the fun of a good sim-racing game. In addition, fictional championships and events keep everything together, granting rythm and a fair learning curve.
 
-On each series banner, you can find these symbols according to how is it close to the real event (if it is inspired on a real competition):
+On each series banner, you can find these symbols according to how close it is the real event (if it is inspired on a real competition):
 ![Realims infographics V2](https://user-images.githubusercontent.com/64638140/201174865-980631f7-22e8-4d37-bb1f-e576de18f1ca.jpg)
 
 ## Mods
