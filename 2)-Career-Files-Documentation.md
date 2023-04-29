@@ -4,12 +4,12 @@ I will show the BTCC series from ACCP as an example so that you can check yourse
 
 ## **Folder hierarchy**
 > series_name
-> > * preview.png
-> > * start.png
-> > * series.ini
-> > * opponents.ini
-> > * eventx
-> > * > event.ini
+> > preview.png
+> > start.png
+> > series.ini
+> > opponents.ini
+> > eventx
+> > > event.ini
 
 ## **Series.ini**
 This file contains all the general information about the serie and some information on how to show the events.
