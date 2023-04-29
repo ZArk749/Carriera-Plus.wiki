@@ -170,3 +170,31 @@ There's no explicit declaration of the series type, but by filling some attribut
 `TIER3=1`
 
 This will tell the game that the player will need 3 bronze medals, 2 silver medals and a golden one to win.
+
+## Opponents.ini
+This file is used as a better alternative than specifiying vehicle opponents on each event when they race in all events, such as with championships. The syntax is basically the same you use on event.ini but with the `[AIX]` tag instead of `[CAR_X]`
+
+Here's an example of opponent:
+
+![immagine](https://user-images.githubusercontent.com/64638140/235297216-dda09317-e540-412e-accd-375f397cac96.png)
+
+I'll let you fiddle around with the values, as they are pretty straightforward and can be generated with Content Manager. Please note that for some reason ballast and restrictor values are not read when they are in a career file. I'm not really sure if this is a bug, but further research on this is required, as unlocking these two values would improve balancing a lot.
+
+Opponents.ini is straight out necessary when you are creating a championship, otherwise the game won't keep track of points assignment. You can use this file with an event-based series as well. In fact, when firing up an event with opponents declaration on both files, the end result is the following:
+* opponents.ini opponents are loaded;
+* if event.ini declares some opponent with the same id as one in the opponents.ini file (e.g. `AI5` and `CAR_5`), they are replaced;
+* if event.ini declares some new opponent, they are added to the grid.
+
+Here are some examples to help you understand better the last two points.
+
+**CASE 1:** let's say that you want Gordon Shedden to be extra careful for the third round of the BTCC series. In that case, all you need to do is to go to the event3 folder, and add to the event.ini file the following block of code:
+
+![immagine](https://user-images.githubusercontent.com/64638140/235298409-bd360d57-4fb4-4b61-b207-15cce2ac114f.png)
+
+You can of course do this with every value, so opponents could ideally change car mid championship, use a different skin for a specific race, or be stronger on a certain track etc.
+
+**CASE 2:** suppose that Shedden's evil twin also shows up at Thruxton as a guest driver. Well, this is no further effort that doing the same thing as before but using the tag `CAR_18` and updating the number in the `CARS` value of the event.ini file. Simple as that! He won't be counted in the standings, but if Shedden's twin gets to points the grid is deprived of every point he brings home.
+
+Another way to achieve the same result is to put a new opponent into opponents.ini and then changing the `CARS` value in every event they compete. This is useful if you want to keep track of the points taken by drivers that don't race in all rounds, but this approach has some limitations.
+
+Let's say you put Shedden 2 and Shedden 3 into opponents.ini with the tags `AI18` and `AI19`, respectively; if you want to make Shedden 2 race on round 3, just increase by one the `CARS` value of the event.ini file. If you want to make both Shedden clones, you do the same thing (but you increase by two of course). If you want to make Shedden 3 race but not shedden 2, there's no way to do that apart from switching them in the order of the opponents.ini file (So that Shedden 2 becomes `AI19` and Shedden 3 gets the `AI18` tag). At that point, though, you won't be able to put Shedden 2 on track without having Shedden 3 as well.
