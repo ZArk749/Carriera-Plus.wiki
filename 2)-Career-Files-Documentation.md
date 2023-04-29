@@ -2,7 +2,7 @@ This section is intended to be as a collection of everything we know about the i
 
 I will show the BTCC series from ACCP as an example so that you can check yourself what is written there.
 
-**FOLDER HIERARCHY:**
+## **FOLDER HIERARCHY:**
 > series_name
 > > * preview.png
 > > * start.png
@@ -11,7 +11,7 @@ I will show the BTCC series from ACCP as an example so that you can check yourse
 > > * eventx
 > > * > event.ini
 
-## Series.ini
+## **Series.ini**
 This file contains all the general information about the serie and some information on how to show the events.
 
 ### [SERIES]
@@ -76,7 +76,7 @@ There's no explicit declaration of the series type, but by filling some attribut
 
 This will tell the game that the player will need 3 bronze medals, 2 silver medals and a golden one to win.
 
-## Opponents.ini
+## **Opponents.ini**
 This file is used as a better alternative than specifiying vehicle opponents on each event when they race in all events, such as with championships. The syntax is basically the same you use on event.ini but with the `[AIX]` tag instead of `[CAR_X]`
 
 Here's an example of opponent:
