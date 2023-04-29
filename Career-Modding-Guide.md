@@ -17,19 +17,19 @@ As previously stated, you will need to code a little. This means working in an e
 This may as well apply to every aspect of life: you need to have a general idea of what kind of mod you want to make. ACCP itself is loosely planned, but some planning is necessary. Even launching a normal AC race that recreates your idea can catch serious issues early on. There's no real need to participate in the event: just let the AI run and see if some problems occour. 
 
 Let's use an example: you want to make a quick race at Imola with the Tatuus FA01, with 100% AI and aggression. I'm using Kunos content in this example to point out that problems occour even with vanilla content.
-If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane if they try to overtake. There is a way to fix (simply lower aggression) this, but the lesson here is that you catched an error and you are able to adjust it without laying a finger: you didn't even need to actually play!
+If you try this, you will find out that the cars will go wide exiting from the Villeneuve chicane if they try to overtake. There is a way to fix this by simply lowering aggression, but the lesson here is that you catched an issue and you are able to adjust it without the need to actually play!
 
 When you are satisfied with your race, use Quick Drive Presets in Content Manager to save your race settings and load them in the future. This also saves a lot of time.
 
-Once all of that is out of the way, you can actually create your mod. As a general advice, work on the UI component last. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event because it wasn't particularly fun?
+Once all of that is out of the way, you can create your career mod quite easily. As a general advice, work on the UI component last. What if you spend 10hours making the perfect image for a certain event, and then you decide to scrap said event because it wasn't particularly fun?
 
-Focus on testing the core content. This is the most time-consuming phase, but doing it will make sure your mod works and you actually want to play with it. Plus, there is no chance you will find all the problems on your own. You may want to share your content with others.
+Focus on testing the core content. This is the most time-consuming phase, but it will make sure your mod works and you actually want to play with it. Also keep in mind that there is no chance you will find all the problems on your own. You may want to share your content with others.
 
 
 ## Getting some quality content
 I recommend [Girellu's wiki](https://github.com/archibaldmilton/Girellu/wiki/List-of-Assetto-Mods) in order to discern good mods from bad mods at a glance. It doesn't keep track of everything of course, and as a matter of fact Carriera Plus uses some content from the "naughty list" for various reasons. It is nonetheless a good reference to understand why you shouldn't use that shady, encrypted car with funny physics.
 
-[This spreadsheet](https://docs.google.com/spreadsheets/d/1UcjQGfjGOAzGPf2VqraRgZsKHmZiTqWJmrnMHHh323A/edit?usp=drivesdk) contains a list of basically every Assetto Corsa track known to man. So if you are trying to recreate that 1965 niche race nobody knows about, you may find your luck there. Maybe cross-reference what you find with Girellu's wiki. Please.
+[This spreadsheet](https://docs.google.com/spreadsheets/d/1UcjQGfjGOAzGPf2VqraRgZsKHmZiTqWJmrnMHHh323A/edit?usp=drivesdk) contains a list of basically every Assetto Corsa track known to man. So if you are trying to recreate that 1965 niche race nobody knows about, you may find your luck there. Maybe cross-reference what you find there with Girellu's wiki. Please.
 
 # Making your first career mod
 This section aims to get a career event done real quick to familiarize with some of the peculiarities of the process. In fact, the quickest method available is to exploit the game itself and make it do the boring work.
@@ -71,7 +71,7 @@ Other than that, for this guide you only need these notions:
 * If you set up some opponents for your event, you will need to copy every `[CAR_X]` tag to the event file. For some reason (probably parallelization) CM doesn't put them in order, but you can dump them at the end of the file to keep your .ini nice and tidy. Please note that this is not the only way to do this. In fact we will see other ways to set up opponents, but this is the most immediate method and it will work for every situation.
 
 ## Step 3 - Testing it out
-You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show and to get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something we will get more in depth in other sections.
+You need to rename the `BASE TEMPLATE` folder to make it recognizable by the launcher/CM. This could have been done earlier, but since not all files were properly filled in, some error messages would show up and get you scared. Plus, editing .ini files while CM is open may lead to crashes. This is something we will get more in depth in other sections.
 
 The naming convention is quite straightforward: you need to put the prefix
 
@@ -95,7 +95,7 @@ You have now made a working career mod! You can test it out to check if everythi
 
 Now that you have your working career mod, you can actually fiddle around with the code that make it work. This section is based on the core notion that in AC **almost every parseable instruction in the .ini files is valid**. Some do break the game, but others can be exploited and we will go in depth of the dos and dont's, and why you would actually want to mess around with the code to make an interesting mod.
 
-I will mostly use the BTCC serie from ACCP so that you can check yourself what is written here.
+I will show the BTCC series from ACCP as an example so that you can check yourself what is written there.
 
 **FOLDER HIERARCHY:**
 > series_name
