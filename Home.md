@@ -15,4 +15,4 @@ On each series banner, you can find these symbols according to how close it is t
 ![Realims infographics V2](https://user-images.githubusercontent.com/64638140/201174865-980631f7-22e8-4d37-bb1f-e576de18f1ca.jpg)
 
 ## Mods
-Following the spirit of Assetto Corsa, this modification makes use of cars and track mods, to which we keep track [here](https://docs.google.com/spreadsheets/d/1nNSL5AZlleBMq6hBjXoNmlM-sXSrdJIIGdMqubfG-KU/edit?usp=sharing). Game DLC are also required as well as [SOL](https://www.racedepartment.com/downloads/sol.24914/).
+Following the spirit of Assetto Corsa, this modification makes use of other cars and track mods, to which we keep track [here](https://docs.google.com/spreadsheets/d/1nNSL5AZlleBMq6hBjXoNmlM-sXSrdJIIGdMqubfG-KU/edit?usp=sharing). Game DLCs are also required as well as [SOL](https://www.racedepartment.com/downloads/sol.24914/).
