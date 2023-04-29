@@ -2,7 +2,7 @@ This section is intended to be as a collection of everything we know about the i
 
 I will show the BTCC series from ACCP as an example so that you can check yourself what is written there.
 
-## **FOLDER HIERARCHY:**
+## **Folder hierarchy**
 > series_name
 > > * preview.png
 > > * start.png
