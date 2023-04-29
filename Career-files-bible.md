@@ -1,6 +1,4 @@
-# Going under the hood
-
-Now that you have your working career mod, you can actually fiddle around with the code that make it work. This section is based on the core notion that in AC **almost every parseable instruction in the .ini files is valid**. Some do break the game, but others can be exploited and we will go in depth of the dos and dont's, and why you would actually want to mess around with the code to make an interesting mod.
+This section is intended to be as a collection of everything we know about the inner workings of career files. This includes describing career files as the developers intended but we will also play with the notion that in AC **almost every parseable instruction in the .ini files is valid**. Some do break the game, but others can be exploited and we will go in depth of the dos and dont's, and why you would actually want to mess around with the code to make an interesting mod.
 
 I will show the BTCC series from ACCP as an example so that you can check yourself what is written there.
 
