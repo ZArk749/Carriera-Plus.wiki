@@ -105,6 +105,6 @@ Another way to achieve the same result is to put a new opponent into opponents.i
 Let's say you put Shedden 2 and Shedden 3 into opponents.ini with the tags `AI18` and `AI19`, respectively; if you want to make Shedden 2 race on round 3, just increase by one the `CARS` value of the event.ini file. If you want to make both Shedden clones, you do the same thing (but you increase by two of course). If you want to make Shedden 3 race but not shedden 2, there's no way to do that apart from switching them in the order of the opponents.ini file (So that Shedden 2 becomes `AI19` and Shedden 3 gets the `AI18` tag). At that point, though, you won't be able to put Shedden 2 on track without having Shedden 3 as well.
 
 ## **Event.ini**
-This is the heart of each race, where everything about launching the game. In fact, it's pretty similar to the race.ini file we talked about in the [quick guide](https://github.com/ZArk749/Carriera-Plus/wiki/1)-Career-Modding-Quick-Guide).
+This is the heart of each race, where everything about launching the game. In fact, it's pretty similar to the race.ini file we talked about in the [quick guide]("https://github.com/ZArk749/Carriera-Plus/wiki/1)-Career-Modding-Quick-Guide").
 ### [EVENT]
 `NAME` 
